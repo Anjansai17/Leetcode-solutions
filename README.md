@@ -14,6 +14,7 @@ Leetcode id : GB2024067188
 | [0605-can-place-flowers](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0605-can-place-flowers) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0835-image-overlap](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0835-image-overlap) |
+| [0860-lemonade-change](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0875-koko-eating-bananas) |
 | [1914-cyclically-rotating-a-grid](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1914-cyclically-rotating-a-grid) |
 | [2451-odd-string-difference](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2451-odd-string-difference) |
@@ -168,6 +169,7 @@ Leetcode id : GB2024067188
 |  |
 | ------- |
 | [0605-can-place-flowers](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0605-can-place-flowers) |
+| [0860-lemonade-change](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0860-lemonade-change) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Bracket Sequences
 |  |
