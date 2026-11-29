@@ -18,6 +18,7 @@ Leetcode id : GB2024067188
 | [0860-lemonade-change](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0875-koko-eating-bananas) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
+| [1710-maximum-units-on-a-truck](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1710-maximum-units-on-a-truck) |
 | [1914-cyclically-rotating-a-grid](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1914-cyclically-rotating-a-grid) |
 | [2451-odd-string-difference](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2451-odd-string-difference) |
 | [2679-sum-in-a-matrix](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2679-sum-in-a-matrix) |
@@ -28,6 +29,7 @@ Leetcode id : GB2024067188
 | [0075-sort-colors](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0075-sort-colors) |
 | [0268-missing-number](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0532-k-diff-pairs-in-an-array) |
+| [1710-maximum-units-on-a-truck](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1710-maximum-units-on-a-truck) |
 | [2679-sum-in-a-matrix](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2679-sum-in-a-matrix) |
 | [2785-sort-vowels-in-a-string](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2785-sort-vowels-in-a-string) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
@@ -176,6 +178,7 @@ Leetcode id : GB2024067188
 | [0860-lemonade-change](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0860-lemonade-change) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
+| [1710-maximum-units-on-a-truck](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1710-maximum-units-on-a-truck) |
 ## Bracket Sequences
 |  |
 | ------- |
