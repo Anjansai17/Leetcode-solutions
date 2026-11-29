@@ -18,6 +18,7 @@ Leetcode id : GB2024067188
 | [0860-lemonade-change](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0875-koko-eating-bananas) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
+| [1642-furthest-building-you-can-reach](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1642-furthest-building-you-can-reach) |
 | [1710-maximum-units-on-a-truck](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1710-maximum-units-on-a-truck) |
 | [1914-cyclically-rotating-a-grid](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1914-cyclically-rotating-a-grid) |
 | [2451-odd-string-difference](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2451-odd-string-difference) |
@@ -36,6 +37,7 @@ Leetcode id : GB2024067188
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [1642-furthest-building-you-can-reach](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1642-furthest-building-you-can-reach) |
 | [2679-sum-in-a-matrix](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2679-sum-in-a-matrix) |
 ## Matrix
 |  |
@@ -178,6 +180,7 @@ Leetcode id : GB2024067188
 | [0860-lemonade-change](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0860-lemonade-change) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
+| [1642-furthest-building-you-can-reach](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1642-furthest-building-you-can-reach) |
 | [1710-maximum-units-on-a-truck](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1710-maximum-units-on-a-truck) |
 ## Bracket Sequences
 |  |
