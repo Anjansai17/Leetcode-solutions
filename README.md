@@ -13,6 +13,7 @@ Leetcode id : GB2024067188
 | [0268-missing-number](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0605-can-place-flowers](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0605-can-place-flowers) |
+| [0621-task-scheduler](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0621-task-scheduler) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0835-image-overlap](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0835-image-overlap) |
 | [0860-lemonade-change](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0860-lemonade-change) |
@@ -30,6 +31,7 @@ Leetcode id : GB2024067188
 | [0075-sort-colors](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0075-sort-colors) |
 | [0268-missing-number](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0532-k-diff-pairs-in-an-array) |
+| [0621-task-scheduler](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0621-task-scheduler) |
 | [1710-maximum-units-on-a-truck](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1710-maximum-units-on-a-truck) |
 | [2679-sum-in-a-matrix](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2679-sum-in-a-matrix) |
 | [2785-sort-vowels-in-a-string](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2785-sort-vowels-in-a-string) |
@@ -37,6 +39,7 @@ Leetcode id : GB2024067188
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0621-task-scheduler](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0621-task-scheduler) |
 | [1642-furthest-building-you-can-reach](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1642-furthest-building-you-can-reach) |
 | [2679-sum-in-a-matrix](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2679-sum-in-a-matrix) |
 ## Matrix
@@ -87,6 +90,7 @@ Leetcode id : GB2024067188
 | [0202-happy-number](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0532-k-diff-pairs-in-an-array) |
+| [0621-task-scheduler](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0621-task-scheduler) |
 | [2325-decode-the-message](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2325-decode-the-message) |
 | [2451-odd-string-difference](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2451-odd-string-difference) |
 | [2716-minimize-string-length](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2716-minimize-string-length) |
@@ -177,6 +181,7 @@ Leetcode id : GB2024067188
 | ------- |
 | [0134-gas-station](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0134-gas-station) |
 | [0605-can-place-flowers](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0605-can-place-flowers) |
+| [0621-task-scheduler](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0621-task-scheduler) |
 | [0860-lemonade-change](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0860-lemonade-change) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
@@ -242,4 +247,8 @@ Leetcode id : GB2024067188
 | [0450-delete-node-in-a-bst](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0450-delete-node-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0700-search-in-a-binary-search-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0783-minimum-distance-between-bst-nodes) |
+## Counting
+|  |
+| ------- |
+| [0621-task-scheduler](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0621-task-scheduler) |
 <!---LeetCode Topics End-->
