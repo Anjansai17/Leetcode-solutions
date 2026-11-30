@@ -65,6 +65,7 @@ Leetcode id : GB2024067188
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0166-fraction-to-recurring-decimal) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
@@ -86,6 +87,7 @@ Leetcode id : GB2024067188
 ## Hash Table
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0166-fraction-to-recurring-decimal) |
 | [0202-happy-number](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0268-missing-number) |
@@ -97,6 +99,7 @@ Leetcode id : GB2024067188
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0029-divide-two-integers) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0166-fraction-to-recurring-decimal) |
