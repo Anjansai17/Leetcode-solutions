@@ -51,6 +51,7 @@ Leetcode id : GB2024067188
 ## Simulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0067-add-binary) |
 | [1914-cyclically-rotating-a-grid](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1914-cyclically-rotating-a-grid) |
 | [2679-sum-in-a-matrix](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2679-sum-in-a-matrix) |
 ## Two Pointers
@@ -66,6 +67,7 @@ Leetcode id : GB2024067188
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0013-roman-to-integer) |
+| [0067-add-binary](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0067-add-binary) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0166-fraction-to-recurring-decimal) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
@@ -101,6 +103,7 @@ Leetcode id : GB2024067188
 | ------- |
 | [0013-roman-to-integer](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0029-divide-two-integers) |
+| [0067-add-binary](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0067-add-binary) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0166-fraction-to-recurring-decimal) |
 | [0202-happy-number](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0202-happy-number) |
@@ -116,6 +119,7 @@ Leetcode id : GB2024067188
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0029-divide-two-integers) |
+| [0067-add-binary](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0067-add-binary) |
 | [0190-reverse-bits](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0190-reverse-bits) |
 | [0231-power-of-two](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0268-missing-number) |
