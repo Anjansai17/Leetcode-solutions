@@ -105,6 +105,7 @@ Leetcode id : GB2024067188
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0043-multiply-strings) |
@@ -132,6 +133,7 @@ Leetcode id : GB2024067188
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0203-remove-linked-list-elements](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0231-power-of-two) |
@@ -145,6 +147,7 @@ Leetcode id : GB2024067188
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0138-copy-list-with-random-pointer](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0138-copy-list-with-random-pointer) |
 | [0203-remove-linked-list-elements](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0206-reverse-linked-list) |
