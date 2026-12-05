@@ -251,6 +251,7 @@ Leetcode id : GB2024067188
 | [0094-binary-tree-inorder-traversal](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0098-validate-binary-search-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0102-binary-tree-level-order-traversal) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
@@ -264,6 +265,7 @@ Leetcode id : GB2024067188
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0098-validate-binary-search-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0543-diameter-of-binary-tree) |
@@ -275,6 +277,7 @@ Leetcode id : GB2024067188
 | [0094-binary-tree-inorder-traversal](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0098-validate-binary-search-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0102-binary-tree-level-order-traversal) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
@@ -287,6 +290,7 @@ Leetcode id : GB2024067188
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0102-binary-tree-level-order-traversal) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0783-minimum-distance-between-bst-nodes) |
 ## Binary Search Tree
