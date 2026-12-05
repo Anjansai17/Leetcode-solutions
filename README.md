@@ -21,6 +21,7 @@ Leetcode id : GB2024067188
 | [0835-image-overlap](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0835-image-overlap) |
 | [0860-lemonade-change](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0875-koko-eating-bananas) |
+| [0912-sort-an-array](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0912-sort-an-array) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1642-furthest-building-you-can-reach](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1642-furthest-building-you-can-reach) |
 | [1710-maximum-units-on-a-truck](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1710-maximum-units-on-a-truck) |
@@ -35,6 +36,7 @@ Leetcode id : GB2024067188
 | [0268-missing-number](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0621-task-scheduler](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0621-task-scheduler) |
+| [0912-sort-an-array](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0912-sort-an-array) |
 | [1710-maximum-units-on-a-truck](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1710-maximum-units-on-a-truck) |
 | [2679-sum-in-a-matrix](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2679-sum-in-a-matrix) |
 | [2785-sort-vowels-in-a-string](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2785-sort-vowels-in-a-string) |
@@ -43,6 +45,7 @@ Leetcode id : GB2024067188
 |  |
 | ------- |
 | [0621-task-scheduler](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0621-task-scheduler) |
+| [0912-sort-an-array](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0912-sort-an-array) |
 | [1642-furthest-building-you-can-reach](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1642-furthest-building-you-can-reach) |
 | [2679-sum-in-a-matrix](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2679-sum-in-a-matrix) |
 ## Matrix
@@ -241,6 +244,7 @@ Leetcode id : GB2024067188
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0190-reverse-bits](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0191-number-of-1-bits) |
+| [0912-sort-an-array](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0912-sort-an-array) |
 ## Tree
 |  |
 | ------- |
@@ -288,4 +292,20 @@ Leetcode id : GB2024067188
 |  |
 | ------- |
 | [0621-task-scheduler](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0621-task-scheduler) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
