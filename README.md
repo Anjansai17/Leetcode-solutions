@@ -6,6 +6,7 @@ Leetcode id : GB2024067188
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0033-search-in-rotated-sorted-array) |
+| [0035-search-insert-position](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0035-search-insert-position) |
 | [0075-sort-colors](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0075-sort-colors) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0134-gas-station](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0134-gas-station) |
@@ -89,6 +90,7 @@ Leetcode id : GB2024067188
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0033-search-in-rotated-sorted-array) |
+| [0035-search-insert-position](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0035-search-insert-position) |
 | [0162-find-peak-element](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0441-arranging-coins](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0441-arranging-coins) |
