@@ -9,6 +9,7 @@ Leetcode id : GB2024067188
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0134-gas-station](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0134-gas-station) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0162-find-peak-element](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0162-find-peak-element) |
 | [0204-count-primes](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0532-k-diff-pairs-in-an-array) |
@@ -86,6 +87,7 @@ Leetcode id : GB2024067188
 ## Binary Search
 |  |
 | ------- |
+| [0162-find-peak-element](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0441-arranging-coins](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0441-arranging-coins) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0532-k-diff-pairs-in-an-array) |
