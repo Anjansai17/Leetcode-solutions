@@ -28,6 +28,7 @@ Leetcode id : GB2024067188
 | [1710-maximum-units-on-a-truck](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1710-maximum-units-on-a-truck) |
 | [1914-cyclically-rotating-a-grid](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1914-cyclically-rotating-a-grid) |
 | [2451-odd-string-difference](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2451-odd-string-difference) |
+| [2551-put-marbles-in-bags](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2551-put-marbles-in-bags) |
 | [2679-sum-in-a-matrix](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2679-sum-in-a-matrix) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Sorting
@@ -40,6 +41,7 @@ Leetcode id : GB2024067188
 | [0881-boats-to-save-people](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0881-boats-to-save-people) |
 | [0912-sort-an-array](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0912-sort-an-array) |
 | [1710-maximum-units-on-a-truck](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1710-maximum-units-on-a-truck) |
+| [2551-put-marbles-in-bags](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2551-put-marbles-in-bags) |
 | [2679-sum-in-a-matrix](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2679-sum-in-a-matrix) |
 | [2785-sort-vowels-in-a-string](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2785-sort-vowels-in-a-string) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
@@ -49,6 +51,7 @@ Leetcode id : GB2024067188
 | [0621-task-scheduler](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0621-task-scheduler) |
 | [0912-sort-an-array](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0912-sort-an-array) |
 | [1642-furthest-building-you-can-reach](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1642-furthest-building-you-can-reach) |
+| [2551-put-marbles-in-bags](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2551-put-marbles-in-bags) |
 | [2679-sum-in-a-matrix](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2679-sum-in-a-matrix) |
 ## Matrix
 |  |
@@ -230,6 +233,7 @@ Leetcode id : GB2024067188
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1642-furthest-building-you-can-reach](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1642-furthest-building-you-can-reach) |
 | [1710-maximum-units-on-a-truck](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1710-maximum-units-on-a-truck) |
+| [2551-put-marbles-in-bags](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2551-put-marbles-in-bags) |
 ## Bracket Sequences
 |  |
 | ------- |
