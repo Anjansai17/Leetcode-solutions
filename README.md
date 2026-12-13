@@ -12,6 +12,7 @@ Leetcode id : GB2024067188
 | [0134-gas-station](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0134-gas-station) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0162-find-peak-element](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0162-find-peak-element) |
+| [0198-house-robber](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0198-house-robber) |
 | [0204-count-primes](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0532-k-diff-pairs-in-an-array) |
@@ -343,6 +344,7 @@ Leetcode id : GB2024067188
 ## Dynamic Programming
 |  |
 | ------- |
+| [0198-house-robber](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0198-house-robber) |
 | [1137-n-th-tribonacci-number](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1137-n-th-tribonacci-number) |
 ## Memoization
 |  |
