@@ -20,6 +20,7 @@ Leetcode id : GB2024067188
 | [0605-can-place-flowers](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0605-can-place-flowers) |
 | [0621-task-scheduler](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0621-task-scheduler) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [0746-min-cost-climbing-stairs](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [0835-image-overlap](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0835-image-overlap) |
 | [0860-lemonade-change](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0875-koko-eating-bananas) |
@@ -349,6 +350,7 @@ Leetcode id : GB2024067188
 | [0070-climbing-stairs](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0213-house-robber-ii) |
+| [0746-min-cost-climbing-stairs](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0746-min-cost-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1137-n-th-tribonacci-number) |
 ## Memoization
 |  |
