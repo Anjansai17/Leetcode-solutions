@@ -89,6 +89,7 @@ Leetcode id : GB2024067188
 | [0013-roman-to-integer](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0043-multiply-strings](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0067-add-binary) |
+| [0091-decode-ways](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0091-decode-ways) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0166-fraction-to-recurring-decimal) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
@@ -348,6 +349,7 @@ Leetcode id : GB2024067188
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0070-climbing-stairs) |
+| [0091-decode-ways](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0091-decode-ways) |
 | [0198-house-robber](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0213-house-robber-ii) |
 | [0746-min-cost-climbing-stairs](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0746-min-cost-climbing-stairs) |
