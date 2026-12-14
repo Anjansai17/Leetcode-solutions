@@ -134,6 +134,7 @@ Leetcode id : GB2024067188
 | [0013-roman-to-integer](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0043-multiply-strings) |
+| [0062-unique-paths](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0062-unique-paths) |
 | [0067-add-binary](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -350,6 +351,7 @@ Leetcode id : GB2024067188
 ## Dynamic Programming
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0091-decode-ways](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0091-decode-ways) |
 | [0198-house-robber](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0198-house-robber) |
@@ -362,4 +364,8 @@ Leetcode id : GB2024067188
 | ------- |
 | [0070-climbing-stairs](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [1137-n-th-tribonacci-number](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1137-n-th-tribonacci-number) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
