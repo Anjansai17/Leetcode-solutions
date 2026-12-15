@@ -371,4 +371,8 @@ Leetcode id : GB2024067188
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0062-unique-paths) |
+## Database
+|  |
+| ------- |
+| [0180-consecutive-numbers](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0180-consecutive-numbers) |
 <!---LeetCode Topics End-->
