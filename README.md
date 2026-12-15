@@ -374,6 +374,7 @@ Leetcode id : GB2024067188
 ## Database
 |  |
 | ------- |
+| [0176-second-highest-salary](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0176-second-highest-salary) |
 | [0180-consecutive-numbers](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0180-consecutive-numbers) |
 | [0197-rising-temperature](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0197-rising-temperature) |
 | [0595-big-countries](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0595-big-countries) |
