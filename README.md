@@ -98,6 +98,7 @@ Leetcode id : GB2024067188
 | [0013-roman-to-integer](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0043-multiply-strings](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0067-add-binary) |
+| [0072-edit-distance](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0072-edit-distance) |
 | [0091-decode-ways](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0091-decode-ways) |
 | [0139-word-break](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0139-word-break) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0166-fraction-to-recurring-decimal) |
@@ -366,6 +367,7 @@ Leetcode id : GB2024067188
 | [0063-unique-paths-ii](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0070-climbing-stairs) |
+| [0072-edit-distance](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0072-edit-distance) |
 | [0091-decode-ways](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0091-decode-ways) |
 | [0120-triangle](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0120-triangle) |
 | [0139-word-break](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0139-word-break) |
