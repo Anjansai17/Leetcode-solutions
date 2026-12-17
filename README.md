@@ -103,6 +103,7 @@ Leetcode id : GB2024067188
 | [0166-fraction-to-recurring-decimal](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0166-fraction-to-recurring-decimal) |
 | [0838-push-dominoes](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0838-push-dominoes) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1143-longest-common-subsequence](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1143-longest-common-subsequence) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [2315-count-asterisks](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2315-count-asterisks) |
 | [2325-decode-the-message](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2325-decode-the-message) |
@@ -375,6 +376,7 @@ Leetcode id : GB2024067188
 | [0790-domino-and-tromino-tiling](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0790-domino-and-tromino-tiling) |
 | [0838-push-dominoes](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0838-push-dominoes) |
 | [1137-n-th-tribonacci-number](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1137-n-th-tribonacci-number) |
+| [1143-longest-common-subsequence](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1143-longest-common-subsequence) |
 | [2585-number-of-ways-to-earn-points](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2585-number-of-ways-to-earn-points) |
 ## Memoization
 |  |
@@ -417,4 +419,8 @@ Leetcode id : GB2024067188
 |  |
 | ------- |
 | [2585-number-of-ways-to-earn-points](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2585-number-of-ways-to-earn-points) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
