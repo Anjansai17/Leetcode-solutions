@@ -13,6 +13,7 @@ Leetcode id : GB2024067188
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0120-triangle](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0120-triangle) |
 | [0134-gas-station](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0134-gas-station) |
+| [0139-word-break](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0139-word-break) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0162-find-peak-element](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0162-find-peak-element) |
 | [0198-house-robber](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0198-house-robber) |
@@ -96,6 +97,7 @@ Leetcode id : GB2024067188
 | [0043-multiply-strings](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0067-add-binary) |
 | [0091-decode-ways](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0091-decode-ways) |
+| [0139-word-break](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0139-word-break) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0166-fraction-to-recurring-decimal) |
 | [0838-push-dominoes](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0838-push-dominoes) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -123,6 +125,7 @@ Leetcode id : GB2024067188
 | ------- |
 | [0013-roman-to-integer](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0138-copy-list-with-random-pointer](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0138-copy-list-with-random-pointer) |
+| [0139-word-break](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [0166-fraction-to-recurring-decimal](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0166-fraction-to-recurring-decimal) |
 | [0202-happy-number](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0202-happy-number) |
@@ -362,6 +365,7 @@ Leetcode id : GB2024067188
 | [0070-climbing-stairs](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0091-decode-ways](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0091-decode-ways) |
 | [0120-triangle](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0120-triangle) |
+| [0139-word-break](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0213-house-robber-ii) |
 | [0746-min-cost-climbing-stairs](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0746-min-cost-climbing-stairs) |
@@ -371,6 +375,7 @@ Leetcode id : GB2024067188
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0139-word-break) |
 | [1137-n-th-tribonacci-number](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1137-n-th-tribonacci-number) |
 ## Combinatorics
 |  |
@@ -386,4 +391,12 @@ Leetcode id : GB2024067188
 | [0577-employee-bonus](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0577-employee-bonus) |
 | [0595-big-countries](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0595-big-countries) |
 | [1683-invalid-tweets](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1683-invalid-tweets) |
+## Trie
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
