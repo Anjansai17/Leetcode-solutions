@@ -379,4 +379,5 @@ Leetcode id : GB2024067188
 | [0197-rising-temperature](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0197-rising-temperature) |
 | [0577-employee-bonus](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0577-employee-bonus) |
 | [0595-big-countries](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0595-big-countries) |
+| [1683-invalid-tweets](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1683-invalid-tweets) |
 <!---LeetCode Topics End-->
