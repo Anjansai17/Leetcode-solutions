@@ -37,6 +37,7 @@ Leetcode id : GB2024067188
 | [1914-cyclically-rotating-a-grid](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1914-cyclically-rotating-a-grid) |
 | [2451-odd-string-difference](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2451-odd-string-difference) |
 | [2551-put-marbles-in-bags](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2551-put-marbles-in-bags) |
+| [2585-number-of-ways-to-earn-points](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2585-number-of-ways-to-earn-points) |
 | [2679-sum-in-a-matrix](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2679-sum-in-a-matrix) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Sorting
@@ -374,6 +375,7 @@ Leetcode id : GB2024067188
 | [0790-domino-and-tromino-tiling](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0790-domino-and-tromino-tiling) |
 | [0838-push-dominoes](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0838-push-dominoes) |
 | [1137-n-th-tribonacci-number](https://github.com/Anjansai17/Leetcode-solutions/tree/master/1137-n-th-tribonacci-number) |
+| [2585-number-of-ways-to-earn-points](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2585-number-of-ways-to-earn-points) |
 ## Memoization
 |  |
 | ------- |
@@ -406,8 +408,13 @@ Leetcode id : GB2024067188
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0416-partition-equal-subset-sum) |
+| [2585-number-of-ways-to-earn-points](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2585-number-of-ways-to-earn-points) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Anjansai17/Leetcode-solutions/tree/master/0416-partition-equal-subset-sum) |
+## Multiple Knapsack
+|  |
+| ------- |
+| [2585-number-of-ways-to-earn-points](https://github.com/Anjansai17/Leetcode-solutions/tree/master/2585-number-of-ways-to-earn-points) |
 <!---LeetCode Topics End-->
